@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#faf9f5">
+    <title>Đăng ký | BếpNhà</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="brand" href="index.html">Bếp<span>Nhà</span>.</a>
+            <nav class="main-nav">
+                <a href="index.html" class="">Trang chủ</a>
+                <a href="explore.html" class="">Khám phá</a>
+                <a href="favorites.html" class="">Yêu thích</a>
+                <a href="manage.html" class="">Sổ tay của tôi</a>
+                <a href="cart.html" class="">Đi chợ</a>
+            </nav>
+            <div class="nav-actions" id="auth-nav"><a class="btn btn-outline" href="login.html">Đăng nhập</a></div>
+        </div>
+    </header>
+    <main class="auth-shell">
+        <section class="auth-card"><span class="eyebrow">Tạo tài khoản</span>
+            <h1>Mở sổ tay của bạn</h1>
+            <p>Lưu lại những công thức ngon và câu chuyện trong căn bếp.</p>
+            <div class="notice">Mật khẩu được Firebase Authentication quản lý, không lưu trực tiếp trong Firestore.
+            </div>
+            <div class="notice error" id="auth-error" hidden></div>
+            <form id="register-form" novalidate>
+                <div class="form-group"><label for="fullName">Họ và tên</label><input id="fullName" required
+                        minlength="2" placeholder="Nguyễn Văn A"></div>
+                <div class="form-group"><label for="email">Email</label><input id="email" type="email" required
+                        placeholder="ban@email.com"></div>
+                <div class="form-group"><label for="password">Mật khẩu</label><input id="password" type="password"
+                        required minlength="6" placeholder="Ít nhất 6 ký tự"></div>
+                <div class="form-group"><label for="confirmPassword">Xác nhận mật khẩu</label><input
+                        id="confirmPassword" type="password" required placeholder="Nhập lại mật khẩu"></div><button
+                    class="btn btn-primary" type="submit">Tạo tài khoản</button>
+            </form>
+            <div class="auth-switch">Đã có tài khoản? <a href="login.html">Đăng nhập</a></div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-inner"><span>© <span id="year"></span> BếpNhà – Sổ tay công thức cá
+                nhân</span><span>Nấu ăn vui hơn, lưu giữ hương vị mỗi ngày.</span></div>
+    </footer>
+    <script type="module" src="js/layout.js"></script>
+    <script type="module" src="js/auth-pages.js"></script>
+</body>
+
+</html>

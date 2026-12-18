@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#faf9f5">
+    <title>Trang chủ | BếpNhà</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="brand" href="index.html">Bếp<span>Nhà</span>.</a>
+            <nav class="main-nav">
+                <a href="index.html" class="active">Trang chủ</a>
+                <a href="explore.html" class="">Khám phá</a>
+                <a href="favorites.html" class="">Yêu thích</a>
+                <a href="manage.html" class="">Sổ tay của tôi</a>
+                <a href="cart.html" class="">Đi chợ</a>
+            </nav>
+            <div class="nav-actions" id="auth-nav"><a class="btn btn-outline" href="login.html">Đăng nhập</a></div>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div><span class="eyebrow">Sổ tay nấu ăn của riêng bạn</span>
+                    <h1>Lưu giữ công thức.<br>Chia sẻ yêu thương.</h1>
+                    <p>Tập hợp những món ăn bạn yêu thích, quản lý nguyên liệu và biến mỗi bữa ăn thành một trải nghiệm
+                        đáng nhớ.</p>
+                    <form class="hero-search" action="explore.html"><input name="s"
+                            placeholder="Bạn muốn nấu món gì hôm nay?"><button class="btn btn-primary">Khám phá</button>
+                    </form>
+                    <div class="category-pills"><a href="explore.html?category=M%C3%B3n%20chay">Món chay</a><a
+                            href="explore.html?category=B%E1%BB%AFa%20s%C3%A1ng">Bữa sáng</a><a
+                            href="explore.html?category=M%C3%B3n%20nhanh">Món nhanh</a></div>
+                </div><img class="hero-image"
+                    src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1100&q=85"
+                    alt="Món ăn tươi ngon">
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <div><span class="eyebrow">Gợi ý hôm nay</span>
+                        <h2>Cảm hứng vào bếp</h2>
+                        <p>Khám phá những món ăn được yêu thích.</p>
+                    </div><a class="btn btn-outline" href="explore.html">Xem tất cả →</a>
+                </div>
+                <div class="recipe-grid" id="featured-grid">
+                    <div class="loading">Đang tải món ăn...</div>
+                </div>
+            </div>
+        </section>
+        <section class="section" style="background:#eef3e9">
+            <div class="container section-head">
+                <div><span class="eyebrow">Bắt đầu ngay</span>
+                    <h2>Góc bếp của riêng bạn</h2>
+                    <p>Tạo tài khoản để lưu công thức, ghi chú nguyên liệu và điều chỉnh khẩu phần.</p>
+                </div><a class="btn btn-primary" href="register.html">Tạo sổ tay miễn phí</a>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-inner"><span>© <span id="year"></span> BếpNhà – Sổ tay công thức cá
+                nhân</span><span>Nấu ăn vui hơn, lưu giữ hương vị mỗi ngày.</span></div>
+    </footer>
+    <script type="module" src="js/layout.js"></script>
+    <script type="module" src="js/index.js"></script>
+</body>
+
+</html>
