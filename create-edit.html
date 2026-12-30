@@ -1,0 +1,26 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#faf9f5"><title>Thêm / sửa công thức | BếpNhà</title><link rel="stylesheet" href="css/style.css"></head><body>
+<header class="site-header"><div class="container nav-wrap">
+<a class="brand" href="index.html">Bếp<span>Nhà</span>.</a>
+<nav class="main-nav">
+<a href="index.html" class="">Trang chủ</a>
+<a href="explore.html" class="">Khám phá</a>
+<a href="favorites.html" class="">Yêu thích</a>
+<a href="manage.html" class="active">Sổ tay của tôi</a>
+<a href="cart.html" class="">Đi chợ</a>
+</nav><div class="nav-actions" id="auth-nav"><a class="btn btn-outline" href="login.html">Đăng nhập</a></div>
+</div></header>
+<main class="container"><div class="page-head"><span class="eyebrow">Sổ tay cá nhân</span><h1 class="page-title" id="form-title">Thêm công thức mới</h1><p class="page-subtitle">Ghi lại nguyên liệu và từng bước để dễ dàng nấu lại.</p></div>
+<form id="recipe-form" class="panel"><div class="form-layout">
+<div class="form-group"><label>Tên món ăn *</label><input name="name" required maxlength="100" placeholder="Ví dụ: Phở bò"></div>
+<div class="form-group"><label>Danh mục</label><select name="category"><option>Khác</option><option>Món chay</option><option>Bữa sáng</option><option>Món nhanh</option><option>Món Việt</option><option>Món chính</option><option>Tráng miệng</option></select></div>
+<div class="form-group wide"><label>Mô tả</label><textarea name="description" placeholder="Giới thiệu ngắn về món ăn..."></textarea></div>
+<div class="form-group wide"><label>URL ảnh món ăn</label><input name="image" type="url" placeholder="https://..."></div>
+<div class="form-group"><label>Thời gian nấu (phút)</label><input name="cookingTime" type="number" min="1" value="30"></div>
+<div class="form-group"><label>Khẩu phần gốc (người)</label><input name="servings" type="number" min="1" value="2"></div>
+<div class="form-group"><label>Thẻ phân loại (ngăn cách bằng dấu phẩy)</label><input name="tags" placeholder="Món chay, Ăn sáng, Nhanh"><div class="tag-suggestions" id="tag-suggestions"><button type="button" class="tag-chip" data-tag="Món chay">Món chay</button><button type="button" class="tag-chip" data-tag="Nhanh">Nhanh</button><button type="button" class="tag-chip" data-tag="Ăn sáng">Ăn sáng</button><button type="button" class="tag-chip" data-tag="Món chính">Món chính</button><button type="button" class="tag-chip" data-tag="Ít dầu mỡ">Ít dầu mỡ</button></div></div>
+<div class="form-group"><label>Chế độ hiển thị</label><select name="visibility" id="visibility"><option value="private">Riêng tư</option><option value="public">Công khai</option></select></div>
+<div class="form-group wide"><div class="section-head"><h2>Nguyên liệu *</h2><button type="button" class="btn btn-outline btn-small" id="add-ingredient">+ Thêm nguyên liệu</button></div><div id="ingredient-list"></div></div>
+<div class="form-group wide"><div class="section-head"><h2>Các bước thực hiện *</h2><button type="button" class="btn btn-outline btn-small" id="add-step">+ Thêm bước</button></div><div id="step-list"></div></div>
+<div class="wide" style="display:flex;gap:10px;justify-content:flex-end"><a class="btn btn-outline" href="manage.html">Hủy</a><button class="btn btn-primary" type="submit">Lưu công thức</button></div>
+</div></form></main>
+<footer class="site-footer"><div class="container footer-inner"><span>© <span id="year"></span> BếpNhà – Sổ tay công thức cá nhân</span><span>Nấu ăn vui hơn, lưu giữ hương vị mỗi ngày.</span></div></footer><script type="module" src="js/layout.js"></script><script type="module" src="js/create-edit.js"></script></body></html>
