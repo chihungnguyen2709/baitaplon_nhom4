@@ -1,0 +1,16 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#faf9f5"><title>Tổng quan | BếpNhà</title><link rel="stylesheet" href="css/style.css"></head><body>
+<header class="site-header"><div class="container nav-wrap">
+<a class="brand" href="index.html">Bếp<span>Nhà</span>.</a>
+<nav class="main-nav">
+<a href="index.html" class="">Trang chủ</a>
+<a href="explore.html" class="">Khám phá</a>
+<a href="favorites.html" class="">Yêu thích</a>
+<a href="manage.html" class="">Sổ tay của tôi</a>
+<a href="cart.html" class="">Đi chợ</a>
+</nav><div class="nav-actions" id="auth-nav"><a class="btn btn-outline" href="login.html">Đăng nhập</a></div>
+</div></header>
+<main class="container"><div class="page-head"><span class="eyebrow">Không gian cá nhân</span><h1 class="page-title">Xin chào, <span id="profile-name">bạn</span>!</h1><p class="page-subtitle" id="profile-email"></p></div>
+<div class="dashboard-grid"><div class="stat-card"><span>Công thức của tôi</span><strong id="recipe-count">0</strong></div><div class="stat-card"><span>Món yêu thích</span><strong id="favorite-count">0</strong></div><div class="stat-card"><span>Thẻ phân loại</span><strong id="tag-count">0</strong></div><div class="stat-card"><span>Món mới tuần này</span><strong id="recent-count">0</strong></div></div>
+<section class="panel"><h2>Thông tin cá nhân</h2><p class="muted">Cập nhật tên hiển thị và thông tin liên hệ của bạn.</p><form id="profile-form" class="form-layout"><div class="form-group"><label>Họ tên</label><input id="profile-fullname" required minlength="2" maxlength="80"></div><div class="form-group"><label>Email (không thể sửa tại đây)</label><input id="profile-email-readonly" type="email" disabled value=""></div><div class="form-group"><label>Số điện thoại</label><input id="profile-phone" type="tel" maxlength="20" placeholder="Số điện thoại"></div><div class="form-group"><label>Giới thiệu</label><input id="profile-bio" maxlength="240" placeholder="Một vài dòng về bạn"></div><div class="wide"><button class="btn btn-primary" type="submit">Lưu hồ sơ</button></div></form></section>
+<div class="section-head"><div><h2>Công thức gần đây</h2><p>Những món bạn vừa lưu vào sổ tay.</p></div><a class="btn btn-primary" href="create-edit.html">+ Thêm công thức</a></div><section class="panel" id="recent-recipes"><p class="muted">Đang tải...</p></section></main>
+<footer class="site-footer"><div class="container footer-inner"><span>© <span id="year"></span> BếpNhà – Sổ tay công thức cá nhân</span><span>Nấu ăn vui hơn, lưu giữ hương vị mỗi ngày.</span></div></footer><script type="module" src="js/layout.js"></script><script type="module" src="js/dashboard.js"></script></body></html>
